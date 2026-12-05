@@ -1,0 +1,5 @@
+title: Fallversion Definition
+description: 設計を守るべき者が、設計を破壊する
+remote_theme: pages-themes/slate@v0.2.0
+plugins:
+  - jekyll-remote-theme
