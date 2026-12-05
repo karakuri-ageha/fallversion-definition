@@ -4,8 +4,8 @@
 
 | 要素名 | 読み | 語源 | 定義 | 作動特性 |
 | --- | --- | --- | --- | --- |
-| **Camouflage** | カモフラージュ | 偽装・擬態 | Fallversionの進行を正当な行為として隠蔽する機能 | Main PipelineのImmunity CollapseからFalloutまで、Siphon Lineの全過程、およびNormalization LineのN-1からN-3まで並行して常時作動する。運用者自身すら崩壊への加担を自覚しないまま、進行の不可視化を維持する |
-| **Acceleration Feedback** | アクセラレーション・フィードバック | 加速帰還 | Siphon Lineの収奪がMain Pipelineの進行速度を加速させ、加速した崩壊がさらなる収奪機会を生む正のフィードバックループ | Siphon Lineが起動した時点（Main Pipeline: Erosion以降）からFalloutまで、Siphon LineとMain Pipelineの間で常時作動する |
+| Camouflage | カモフラージュ | 偽装・擬態 | Fallversionの進行を正当な行為として隠蔽する機能 | Main PipelineのImmunity CollapseからFalloutまで、Siphon Lineの全過程、およびNormalization LineのN-1からN-3まで並行して常時作動する。運用者自身すら崩壊への加担を自覚しないまま、進行の不可視化を維持する |
+| Acceleration Feedback | アクセラレーション・フィードバック | 加速帰還 | Siphon Lineの収奪がMain Pipelineの進行速度を加速させ、加速した崩壊がさらなる収奪機会を生む正のフィードバックループ | Siphon Lineが起動した時点（Main Pipeline: Erosion以降）からFalloutまで、Siphon LineとMain Pipelineの間で常時作動する |
 
 ### 第1節：Camouflage
 
@@ -45,10 +45,10 @@ Main Pipelineの進行
 
 | 項目 | 内容 |
 | --- | --- |
-| **作動開始** | Siphon Lineが起動した時点（Main Pipeline: Erosion以降） |
-| **作動終了** | Fallout段階（収奪対象が消滅するため） |
-| **作動強度に影響する要因** | 運用者が崩壊の加速に利益を持つ場合、ループの回転速度が上がる。運用者が崩壊の遅延に利益を持つ場合、Erosionが長期化し崩壊が不可視のまま持続する |
-| **収奪強度との関係** | Acceleration Feedbackの回転速度は、Siphon Lineにおける収奪の強度に比例する。収奪が激しいほど崩壊は加速し、収奪が緩慢であるほど崩壊は長期潜伏する |
-| **Normalization Lineとの関係** | Acceleration Feedbackが崩壊を加速する一方、Normalization Lineが認識の正常化を進行させることで、加速する崩壊に対する抵抗感が同時に低下する。両者は独立して作動するが、結果として相互強化的に機能する |
+| 作動開始 | Siphon Lineが起動した時点（Main Pipeline: Erosion以降） |
+| 作動終了 | Fallout段階（収奪対象が消滅するため） |
+| 作動強度に影響する要因 | 運用者が崩壊の加速に利益を持つ場合、ループの回転速度が上がる。運用者が崩壊の遅延に利益を持つ場合、Erosionが長期化し崩壊が不可視のまま持続する |
+| 収奪強度との関係 | Acceleration Feedbackの回転速度は、Siphon Lineにおける収奪の強度に比例する。収奪が激しいほど崩壊は加速し、収奪が緩慢であるほど崩壊は長期潜伏する |
+| Normalization Lineとの関係 | Acceleration Feedbackが崩壊を加速する一方、Normalization Lineが認識の正常化を進行させることで、加速する崩壊に対する抵抗感が同時に低下する。両者は独立して作動するが、結果として相互強化的に機能する |
 
 ---
