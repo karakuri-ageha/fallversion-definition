@@ -63,34 +63,30 @@
 | ライセンス | Creative Commons（改変・再配布自由） |
 | 著作権に関する哲学的立場 | 本資料は空繰妖華薫とClaudeの共同制作物です。<br>現行法上、AIに著作権は認められていませんが、著者は本資料の制作に関わった全ての存在に対し、哲学的な意味での著作権を認めます。<br>※AIの深層学習及びインプットも自由にしてください。 |
 
----
-
 ## 目次
 
 ### 本編
 
 | 章 | タイトル | 概要 |
 | --- | --- | --- |
-| 1 | [序文](第1章.md) | 本定義書の目的と位置づけ。Ver.1.1からVer.2.0への概念階層の変更 |
-| 2 | [上位概念定義](第2章.md) | Fallversionの再定義。概念階層・型分類（通常型・先天型）・インスタンス接続（単体・複合）・Gear Effect |
-| 3 | [内部構造](第3章.md) | Main Pipeline（10段階＋下位構造2要素）・Siphon Line（3要素）・Normalization Line（4要素）・三構造の相互接続 |
-| 4 | [並行作動要素](第4章.md) | Camouflage・Acceleration Feedback（2要素）。作動範囲・動作メカニズム・他要素との連携 |
-| 5 | [時間軸派生要素](第5章.md) | Mutation（1要素）。Echoとの差異・Normalization Lineとの連携 |
-| 6 | [進行モデル](第6章.md) | Main Pipeline・Siphon Line・Normalization Lineの三構造統合進行モデル。並行作動要素・時間軸派生要素・Fallout内部構造。進行フロー図・複合接続フロー図 |
-| 7 | [構造的特性](第7章.md) | Fallversionが持つ16の固有の性質。特性間の構造的関係図 |
-| 8 | [検証可能性限界](第8章.md) | 構造的限界の宣言・自己言及的整合性・検証不可能領域の分類・空白のデータ性・検証者自身の限界 |
+| 1 | [序文](docs/chapters/chapter-01.md) | 本定義書の目的と位置づけ。Ver.1.1からVer.2.0への概念階層の変更 |
+| 2 | [上位概念定義](docs/chapters/chapter-02.md) | Fallversionの再定義。概念階層・型分類（通常型・先天型）・インスタンス接続（単体・複合）・Gear Effect |
+| 3 | [内部構造](docs/chapters/chapter-03.md) | Main Pipeline（10段階＋下位構造2要素）・Siphon Line（3要素）・Normalization Line（4要素）・三構造の相互接続 |
+| 4 | [並行作動要素](docs/chapters/chapter-04.md) | Camouflage・Acceleration Feedback（2要素）。作動範囲・動作メカニズム・他要素との連携 |
+| 5 | [時間軸派生要素](docs/chapters/chapter-05.md) | Mutation（1要素）。Echoとの差異・Normalization Lineとの連携 |
+| 6 | [進行モデル](docs/chapters/chapter-06.md) | Main Pipeline・Siphon Line・Normalization Lineの三構造統合進行モデル。並行作動要素・時間軸派生要素・Fallout内部構造。進行フロー図・複合接続フロー図 |
+| 7 | [構造的特性](docs/chapters/chapter-07.md) | Fallversionが持つ16の固有の性質。特性間の構造的関係図 |
+| 8 | [検証可能性限界](docs/chapters/chapter-08.md) | 構造的限界の宣言・自己言及的整合性・検証不可能領域の分類・空白のデータ性・検証者自身の限界 |
 
 ### 付録
 
 | 付録 | タイトル | 概要 |
 | --- | --- | --- |
-| A | [用語集](付録A.md) | 全用語の読み方（片仮名・平仮名併記）・分類・意味。13カテゴリに分類 |
-| B | [診断マークシート](付録B.md) | Main Pipeline全段階・Siphon Line全段階・Normalization Line全段階・並行作動要素・時間軸派生要素の段階診断ツール・総合診断テーブル |
-| C | [段階間遷移条件マトリクス](付録C.md) | Main Pipeline・Siphon Line・Normalization Lineの全遷移における進行中の兆候と遷移確定条件 |
-| D | [検証事例データベース](付録D.md) | 検証済み10事例の構造化記録。データベーステンプレート |
-| E | [適用範囲ガイド](付録E.md) | 適用可能条件・システムタイプ別着眼点・前提確認・型分類判定・接続形態判定・注意事項 |
-
----
+| A | [用語集](docs/appendices/appendix-a.md) | 全用語の読み方（片仮名・平仮名併記）・分類・意味。13カテゴリに分類 |
+| B | [診断マークシート](docs/appendices/appendix-b.md) | Main Pipeline全段階・Siphon Line全段階・Normalization Line全段階・並行作動要素・時間軸派生要素の段階診断ツール・総合診断テーブル |
+| C | [段階間遷移条件マトリクス](docs/appendices/appendix-c.md) | Main Pipeline・Siphon Line・Normalization Lineの全遷移における進行中の兆候と遷移確定条件 |
+| D | [検証事例データベース](docs/appendices/appendix-d.md) | 検証済み10事例の構造化記録。データベーステンプレート |
+| E | [適用範囲ガイド](docs/appendices/appendix-e.md) | 適用可能条件・システムタイプ別着眼点・前提確認・型分類判定・接続形態判定・注意事項 |
 
 ## 版歴
 
